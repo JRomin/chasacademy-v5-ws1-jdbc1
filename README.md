@@ -8,6 +8,6 @@ Klona ner det här repo:t och ha som bas för att lösa uppgiften på egen hand.
 
 ## Teknisk info
 
-Projektet är designat med Spring Boot 3.5.7 och fungerar med Java 17 eller nyare. Det är en medföljande gradle wrapper så för att bygga i en terminal/kommandotolk kör ```./gradlew bootRun```.
+Projektet är designat med Spring Boot 4.0 och fungerar med Java 17 eller nyare. Det är en medföljande gradle wrapper så för att bygga i en terminal/kommandotolk kör ```./gradlew bootRun```.
 
 Kommandot ovan kommer bygga projektet och starta applikationen. Samma flöde går att åstakomma via IntelliJ och det kommer visas under workshoppen.
